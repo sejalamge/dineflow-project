@@ -1,0 +1,44 @@
+:root {
+  --primary: #2E7D32;
+  --primary-hover: #256528;
+
+  --background: #F5F7FA;
+  --surface: #FFFFFF;
+
+  --text: #111827;
+  --text-light: #6B7280;
+
+  --border: #E5E7EB;
+
+  --success: #2E7D32;
+  --warning: #D97706;
+  --danger: #DC2626;
+
+  --radius: 16px;
+
+  --shadow:
+    0 6px 18px rgba(0,0,0,.05);
+
+  --transition: .25s ease;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family: Inter, Arial, sans-serif;
+  background:var(--background);
+  color:var(--text);
+}
+
+button{
+  font-family:inherit;
+}
+
+input,
+select{
+  font-family:inherit;
+}

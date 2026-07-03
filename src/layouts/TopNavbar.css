@@ -1,0 +1,81 @@
+.topbar {
+  height: 72px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 32px;
+  position: relative;
+  z-index: 1000;
+}
+
+.left h2 {
+  margin: 0;
+  color: #111827;
+  font-size: 24px;
+}
+
+.left p {
+  margin: 4px 0 0;
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.search {
+  width: 280px;
+  padding: 11px 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search:focus {
+  border-color: #22c55e;
+}
+
+.notification {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: #f3f4f6;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  position: relative;
+  z-index: 1100;
+}
+
+.profile {
+  display: flex;
+  flex-direction: column;
+  text-align: right;
+}
+
+.profile strong {
+  color: #111827;
+}
+
+.profile span {
+  color: #6b7280;
+  font-size: 13px;
+}
+.notificationBox {
+  position: absolute;
+  top: 72px;
+  right: 32px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 12px;
+  border-radius: 10px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.08);
+  z-index: 999;
+}
